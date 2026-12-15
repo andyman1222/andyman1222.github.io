@@ -118,6 +118,9 @@
 				<input type="checkbox" name="teaching" id="teachingin"
 					oninput="document.querySelectorAll('.teaching').forEach((v) => v.style.display = (document.querySelector('#teachingin').checked ? 'initial' : 'none'));"
 					checked><label for="Teaching">Show teaching/TA?</label>&nbsp;&nbsp;&nbsp;&nbsp;
+				<input type="checkbox" name="port" id="portin"
+					oninput="document.querySelectorAll('.port').forEach((v) => v.style.display = (document.querySelector('#portin').checked ? 'initial' : 'none'));"
+					checked><label for="Portfolio">Show portfolio specific content?</label>&nbsp;&nbsp;&nbsp;&nbsp;
 				Objective: <select name="objective" id="objective"
 					onchange="document.getElementById('objText').innerText = document.getElementById('objective').value">
 					<option
@@ -455,15 +458,23 @@
 						</div>
 					</div>
 					<section id="links" style="flex: auto">
-						<h2>Repositories</h3>
-							<p class="indent2">
-							<ul>
-								<li><a href="https://github.com/andyman1222">github/andyman1222</a></li>
-								<li><a href="https://github.com/Andyman1222School">github/Andyman1222School</a></li>
-								<li><a href="https://github.com/AndyQuantonium">github/AndyQuantonium</a></li>
-								<li><a href="https://gitlab.com/andyman1222">gitlab/andyman1222</a></li>
-							</ul>
-							</span></span></p>
+						<h2>Repositories</h2>
+						<p class="indent2">
+						<ul>
+							<li><a href="https://github.com/andyman1222">github/andyman1222</a></li>
+							<li><a href="https://github.com/Andyman1222School">github/Andyman1222School</a></li>
+							<li><a href="https://github.com/AndyQuantonium">github/AndyQuantonium</a></li>
+							<li><a href="https://gitlab.com/andyman1222">gitlab/andyman1222</a></li>
+						</ul>
+						</span></span></p>
+					</section>
+					<section id="port" style="flex: auto">
+						<h2>Portfolio</h2>
+						<p class="indent2">
+						<ul>
+							<li><a href="https://andyherbert.net/portfolio">andyherbert.net/portfolio</a></li>
+						</ul>
+						Tech art/vfx, game design, and photography/cinematography</p>
 					</section>
 				</section>
 
